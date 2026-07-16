@@ -1,0 +1,41 @@
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* The navbar container */
+    .navbar {
+      display: flex;                 /* lay children in a row */
+      align-items: center;           /* vertically center them */
+      justify-content: space-between;/* logo left, links right */
+      background-color: #1f2937;
+      padding: 1rem 2rem;
+      font-family: sans-serif;
+    }
+
+    /* Logo / brand name */
+    .navbar .logo {
+      color: #ffffff;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* The list of links */
+    .navbar .nav-links {
+      display: flex;
+      list-style: none;              /* remove bullet points */
+      gap: 1.5rem;                   /* space between links */
+    }
+
+    .navbar .nav-links a {
+      color: #d1d5db;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .navbar .nav-links a:hover {
+      color: #ffffff;               /* highlight on hover */
+    }
